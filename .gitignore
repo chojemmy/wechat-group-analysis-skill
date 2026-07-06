@@ -1,0 +1,34 @@
+# Local/private WorkBuddy state
+.workbuddy/
+
+# Real chat records should never be committed by default
+chat-records/
+raw-records/
+exports/
+private/
+
+# Generated artifacts (except fictional public examples)
+*.png
+*.pdf
+*.webp
+*.jpg
+*.jpeg
+!examples/*.png
+!examples/*.pdf
+
+# Local system files
+.DS_Store
+Thumbs.db
+
+# Secrets and local configs
+.env
+*.env
+secrets.json
+config.local.*
+
+# Python/Node caches
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+venv/
